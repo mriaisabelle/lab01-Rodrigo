@@ -1,0 +1,111 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff9fb;
+    color: #59434d;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #c982a0 !important;
+    padding: 15px 0;
+}
+
+.navbar-brand {
+    color: white !important;
+    font-size: 23px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.nav-link {
+    color: white !important;
+    font-weight: 500;
+    margin-left: 15px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #ffe3ed !important;
+}
+
+/* Hero */
+#home {
+    background: linear-gradient(135deg, #ffe8f0, #fff5f8);
+    padding: 100px 20px !important;
+}
+
+#home h1 {
+    color: #b65f83;
+    font-size: 42px;
+    font-weight: 700;
+}
+
+#home p {
+    color: #806573;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+/* Button */
+.btn-primary {
+    background-color: #c982a0;
+    border: none;
+    border-radius: 30px;
+    padding: 12px 28px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #ad587d;
+    transform: translateY(-2px);
+}
+
+/* Cards */
+.card {
+    background-color: white;
+    border: 1px solid #f5dce6;
+    border-radius: 18px;
+    padding: 15px;
+    min-height: 150px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(201, 130, 160, 0.08);
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(201, 130, 160, 0.2);
+}
+
+.card h5 {
+    color: #b65f83;
+    font-weight: 600;
+}
+
+.card p {
+    color: #806573;
+    font-size: 14px;
+}
+
+/* Footer */
+footer {
+    background-color: #c982a0 !important;
+    color: white;
+    padding: 20px !important;
+    letter-spacing: 0.5px;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+    #home h1 {
+        font-size: 30px;
+    }
+
+    #home {
+        padding: 70px 15px !important;
+    }
+
+    .nav-link {
+        margin-left: 0;
+    }
+}
